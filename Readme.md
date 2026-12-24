@@ -15,7 +15,7 @@ Script em Batch que mostra, direto no terminal, o nome e a senha do Wi-Fi ao qua
 
 <img width="520" height="250" alt="Image" src="https://github.com/user-attachments/assets/1fe8b580-b0f5-4ecd-b0e5-f9c67f08fb3a" />
 
-O nome da rede e a senha mudam conforme a rede conectada.
+Se der erro de primeira, tente rodar como admin.
 
 ## Sobre
 
